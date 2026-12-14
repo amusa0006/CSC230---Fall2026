@@ -7,8 +7,8 @@
       Tutorial Case
 
       Red Ball Pizza Survey Form
-      Author: 
-      Date:   
+      Author: Abdirahman Musa
+      Date: 12/13/26  
 
       Filename:   rb_survey.html
 
@@ -19,6 +19,7 @@
    <title>Red Ball Survey</title>
    <link href="rb_reset.css" rel="stylesheet" />
    <link href="rb_styles.css" rel="stylesheet" />
+   <script src="rb_formsubmit.js"></script>
 
 </head>
 
@@ -52,7 +53,54 @@
          parties, <em>ever</em>. </p>
       <p>Required values are marked by an asterisk (*)</p>
 
-     
+   <form id="survey" action="https://www.example.com/redbull/survey" method="post">
+      <fieldset id="custInfo"
+      <legend>Customer Information</legend>
+      Name*
+      <input name ="custName" id="name" type="text"
+      street address
+      <input name = "custstreet" id="street" type="text"/>
+      City
+      <input name = "custcity" id="city" type="text" />
+      State
+      <input name = "custstate" id="state" type="text" />
+      Postal Code
+      <input name = "custzip" id="zip" type="text" />
+      Phone number
+      <input name = "custphone" id="phone" type="text" />
+      E-mail 
+      <input name = "custemail" id="email" type="text" />
+      </fieldset>
+
+      <fieldset id="expInfo"
+      <legend>Share your Experience at Red Ball Pizza</legend>
+      </fieldset>
+   </form>
+      <fieldset>
+         <legend>Customer Information</legend>
+         <label for="name">Name: *</label>
+         <input type="text" id="name" name="name" required />
+         <label for="email">Email: *</label>
+         <input type="email" id="email" name="email" required />
+         <label for="phone">Phone:</label>
+         <input type="tel" id="phone" name="phone" />
+      </fieldset>
+      <fieldset>
+         <legend>Feedback</legend>
+         <label for="experience">Overall Experience: *</label>
+         <select id="experience" name="experience" required>
+            <option value="">Select...</option>
+            <option value="excellent">Excellent</option>
+            <option value="good">Good</option>
+            <option value="average">Average</option>
+            <option value="poor">Poor</option>
+         </select>
+         <label for="comments">Additional Comments:</label>
+         <textarea id="comments" name="comments"></textarea>
+      </fieldset>
+      <button type="submit">Submit Survey</button>
+
+   </form>
    </section>
    <footer>
       <h1>ORDER</h1>
