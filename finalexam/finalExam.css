@@ -1,0 +1,80 @@
+/* Body styling */
+body {
+font-family: Verdana, Tahoma, Helvetica, sans-serif;
+color: rgb(167, 52, 52);
+font-size: 16pt;
+width: 85%;
+margin: auto;
+background-color: #222222; 
+}
+
+/* Header h1 styling */
+header h1 {
+font-size: 36pt;
+margin: 35pt 0px 0px 0px; 
+padding: 15px 0px 0px 15px; 
+background-color: #7c3c3c; 
+}
+
+/* Header h3 styling */
+header h3 {
+font-size: 24pt;
+margin: 0px;
+padding: 0px 0px 15px 15px; 
+background-color: #9ac2a6e1; 
+}
+
+/* General h1 styling */
+h1 {
+font-family: Arial, sans-serif;
+font-size: 22pt;
+text-align: left;
+letter-spacing: 2px;
+margin: 0px;
+padding: 15px 0px 0px 15px; 
+color: #1524c9; 
+}
+nav {
+background-color: #c4a130; 
+color: #bea61d; 
+text-align: center; 
+vertical-align: top; 
+width: 25%;
+margin: 0px;
+padding: 0px;
+height: 800px; 
+}
+
+/* General h3 styling */
+h3 {
+font-family: Arial, sans-serif;
+font-size: 16pt;
+text-align: left;
+color: #55b71c; 
+}
+
+/* Paragraph styling */
+p {
+margin: 15px;
+padding: 15px;
+}
+
+/* Hyperlink styling */
+a {
+text-decoration: none; 
+}
+
+a:hover {
+color: #ff9800; 
+}
+
+/* Table and Table Cell styling */
+table {
+border: none;
+width: 90%;
+margin-left: 30px;
+}
+
+td, th {
+padding: 2px 5px; 
+}
